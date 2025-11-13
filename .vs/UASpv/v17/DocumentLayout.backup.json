@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PemrogramanVisual\\UASpv\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\landingpage.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\landingpage.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\landingpage.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\landingpage.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\loginadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\loginadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\loginsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\loginsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\signup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\signup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\dashboardsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\dashboardsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\formdetailsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\formdetailsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\dashboardsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\dashboardsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|d:\\pemrogramanvisual\\uaspv\\uaspv\\loginsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\loginsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\dashboardadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\dashboardadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\koneksidb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\koneksidb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\formdetailsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\formdetailsiswa.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\dashboardadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\dashboardadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\loginadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\loginadmin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|D:\\PemrogramanVisual\\UASpv\\uaspv\\signup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{25E3BFE1-2AA6-4494-9607-2D6AEF9700DD}|UASpv\\UASpv.vbproj|solutionrelative:uaspv\\signup.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|UASpv||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginSiswa.vb [Design]",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginSiswa.vb",
+              "RelativeDocumentMoniker": "UASpv\\LoginSiswa.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginSiswa.vb [Design]",
+              "RelativeToolTip": "UASpv\\LoginSiswa.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T13:20:57.885Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignUp.vb [Design]",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\SignUp.vb",
+              "RelativeDocumentMoniker": "UASpv\\SignUp.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\SignUp.vb [Design]",
+              "RelativeToolTip": "UASpv\\SignUp.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-31T09:00:41.808Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginAdmin.vb [Design]",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginAdmin.vb",
+              "RelativeDocumentMoniker": "UASpv\\LoginAdmin.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginAdmin.vb [Design]",
+              "RelativeToolTip": "UASpv\\LoginAdmin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T13:21:38.854Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LandingPage.vb [Design]",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LandingPage.vb",
+              "RelativeDocumentMoniker": "UASpv\\LandingPage.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LandingPage.vb [Design]",
+              "RelativeToolTip": "UASpv\\LandingPage.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-31T05:05:18.961Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LandingPage.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LandingPage.vb",
+              "RelativeDocumentMoniker": "UASpv\\LandingPage.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LandingPage.vb",
+              "RelativeToolTip": "UASpv\\LandingPage.vb",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-31T05:41:04.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashboardSiswa.vb [Design]",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardSiswa.vb",
+              "RelativeDocumentMoniker": "UASpv\\DashboardSiswa.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardSiswa.vb [Design]",
+              "RelativeToolTip": "UASpv\\DashboardSiswa.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T11:17:34.832Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormDetailSiswa.vb [Design]",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\FormDetailSiswa.vb",
+              "RelativeDocumentMoniker": "UASpv\\FormDetailSiswa.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\FormDetailSiswa.vb [Design]",
+              "RelativeToolTip": "UASpv\\FormDetailSiswa.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T09:40:29.298Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashboardSiswa.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardSiswa.vb",
+              "RelativeDocumentMoniker": "UASpv\\DashboardSiswa.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardSiswa.vb",
+              "RelativeToolTip": "UASpv\\DashboardSiswa.vb",
+              "ViewState": "AgIAAI8BAAAAAAAAAAAmwJ4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T11:17:37.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginSiswa.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginSiswa.vb",
+              "RelativeDocumentMoniker": "UASpv\\LoginSiswa.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginSiswa.vb",
+              "RelativeToolTip": "UASpv\\LoginSiswa.vb",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T11:42:10.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardAdmin.vb [Design]",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardAdmin.vb",
+              "RelativeDocumentMoniker": "UASpv\\DashboardAdmin.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardAdmin.vb [Design]",
+              "RelativeToolTip": "UASpv\\DashboardAdmin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T09:20:23.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KoneksiDB.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\KoneksiDB.vb",
+              "RelativeDocumentMoniker": "UASpv\\KoneksiDB.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\KoneksiDB.vb",
+              "RelativeToolTip": "UASpv\\KoneksiDB.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-04T11:19:44.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormDetailSiswa.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\FormDetailSiswa.vb",
+              "RelativeDocumentMoniker": "UASpv\\FormDetailSiswa.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\FormDetailSiswa.vb",
+              "RelativeToolTip": "UASpv\\FormDetailSiswa.vb",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T12:22:00.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DashboardAdmin.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardAdmin.vb",
+              "RelativeDocumentMoniker": "UASpv\\DashboardAdmin.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\DashboardAdmin.vb",
+              "RelativeToolTip": "UASpv\\DashboardAdmin.vb",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T09:40:04.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginAdmin.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginAdmin.vb",
+              "RelativeDocumentMoniker": "UASpv\\LoginAdmin.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\LoginAdmin.vb",
+              "RelativeToolTip": "UASpv\\LoginAdmin.vb",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAQAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-05T09:19:08.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SignUp.vb",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\SignUp.vb",
+              "RelativeDocumentMoniker": "UASpv\\SignUp.vb",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\SignUp.vb",
+              "RelativeToolTip": "UASpv\\SignUp.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-31T09:17:17.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UASpv",
+              "DocumentMoniker": "D:\\PemrogramanVisual\\UASpv\\UASpv\\UASpv.vbproj",
+              "RelativeDocumentMoniker": "UASpv\\UASpv.vbproj",
+              "ToolTip": "D:\\PemrogramanVisual\\UASpv\\UASpv\\UASpv.vbproj",
+              "RelativeToolTip": "UASpv\\UASpv.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-31T08:46:07.816Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 46,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
